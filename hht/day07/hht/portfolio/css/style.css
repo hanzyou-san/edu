@@ -1,0 +1,650 @@
+:root {
+  color-scheme: light;
+  --ink: #2b2043;
+  --night: #26153e;
+  --pink: #f04491;
+  --orange: #f78b38;
+  --yellow: #f4d94c;
+  --green: #39b985;
+  --blue: #369fe0;
+  --purple: #8052c7;
+  --rainbow: linear-gradient(110deg, #ff5793, #ffa43b, #f8df4e, #4bc88a, #42b6e8, #a46ce0);
+  --paper: rgba(255, 255, 255, 0.9);
+  --muted: #625875;
+  font-family: "Yu Gothic", "Meiryo", sans-serif;
+  color: var(--ink);
+  background: #f5efff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  line-height: 1.8;
+  background-color: #f5efff;
+  background-image: url("../assets/eita-rainbow.jpg"), linear-gradient(135deg, #fff0f7, #f0efff 50%, #ecfff6);
+  background-size: 150px 150px, 100% 100%;
+  background-repeat: repeat, no-repeat;
+  background-attachment: fixed;
+}
+
+a {
+  color: #6337a4;
+}
+
+.site-header {
+  padding: 4.5rem 1.5rem 5rem;
+  color: #fff;
+  border-bottom: 5px solid #fff;
+  background-image:
+    linear-gradient(120deg, rgba(181, 21, 86, 0.92), rgba(178, 76, 11, 0.92), rgba(146, 116, 7, 0.94), rgba(3, 110, 65, 0.93), rgba(15, 79, 141, 0.93), rgba(82, 38, 147, 0.94)),
+    url("../assets/eita-rainbow.jpg");
+  background-size: 100% 100%, 120px 120px;
+  background-repeat: no-repeat, repeat;
+}
+
+.hero {
+  width: min(100%, 980px);
+  margin: 0 auto;
+}
+
+.flight-track {
+  position: relative;
+  height: 6rem;
+  margin: 1.75rem 0 1.25rem;
+  overflow: hidden;
+  border-top: 1px solid rgba(255, 255, 255, 0.6);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.6);
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0.24), transparent 70%);
+}
+
+.flight-track-label,
+.flight-track-destination {
+  position: absolute;
+  top: 0.35rem;
+  color: #fff;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+}
+
+.flight-track-label {
+  left: 0.25rem;
+}
+
+.flight-track-destination {
+  right: 0.25rem;
+}
+
+.flight-line {
+  position: absolute;
+  top: 58%;
+  right: 0.5rem;
+  left: 0.5rem;
+  border-top: 2px dashed rgba(255, 255, 255, 0.85);
+}
+
+.hero-drone {
+  position: absolute;
+  top: 58%;
+  left: 0;
+  width: clamp(4.5rem, 8vw, 5.25rem);
+  overflow: visible;
+  filter: drop-shadow(0 5px 8px rgba(0, 0, 0, 0.25));
+  transform: translateY(-50%);
+  animation: drone-cruise 4.5s ease-in-out 1 forwards;
+}
+
+.drone-frame {
+  fill: none;
+  stroke: #fff;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 3;
+}
+
+.drone-rotor {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: rotor-spin 280ms linear 16;
+}
+
+.drone-rotor ellipse {
+  fill: rgba(255, 255, 255, 0.5);
+  stroke: #fff;
+  stroke-width: 2;
+}
+
+.drone-rotor circle {
+  fill: #fff06a;
+  stroke: var(--night);
+  stroke-width: 1;
+}
+
+.drone-body {
+  fill: #ff5b99;
+  stroke: #fff06a;
+  stroke-width: 2;
+}
+
+.drone-camera {
+  fill: var(--night);
+  stroke: #fff;
+  stroke-width: 2;
+}
+
+@keyframes drone-cruise {
+  0% {
+    left: 0;
+    transform: translateY(-50%) rotate(-4deg);
+  }
+
+  48% {
+    transform: translateY(calc(-50% - 6px)) rotate(0);
+  }
+
+  100% {
+    left: calc(100% - 5.25rem);
+    transform: translateY(calc(-50% + 4px)) rotate(4deg);
+  }
+}
+
+@keyframes rotor-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.eyebrow {
+  margin: 0 0 0.6rem;
+  color: var(--purple);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+}
+
+.site-header .eyebrow {
+  color: #fff5a8;
+  text-shadow: 0 1px 3px rgba(38, 21, 62, 0.45);
+}
+
+h1,
+h2,
+p {
+  margin-top: 0;
+}
+
+h1 {
+  margin-bottom: 0.5rem;
+  font-size: clamp(2.5rem, 8vw, 5rem);
+  line-height: 1.15;
+}
+
+.hero h1 {
+  width: fit-content;
+  color: #fff;
+  background: linear-gradient(90deg, #fff06a, #fff, #9cf7de, #ffbee0);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 3px 1px rgba(0, 0, 0, 0.35));
+}
+
+.hero-lead {
+  max-width: 38rem;
+  margin-bottom: 1.5rem;
+  color: #fff;
+  text-shadow: 0 1px 3px rgba(38, 21, 62, 0.5);
+  font-size: clamp(1.05rem, 2.5vw, 1.3rem);
+}
+
+.button {
+  display: inline-block;
+  padding: 0.7rem 1.2rem;
+  border-radius: 999px;
+  color: #24163b;
+  border: 2px solid #fff;
+  background: var(--rainbow);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.button:hover,
+.button:focus-visible {
+  background: #fff;
+  outline: 3px solid #fff06a;
+  outline-offset: 3px;
+}
+
+.fiction-note {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.site-header .fiction-note {
+  margin: 1rem 0 0;
+  color: #fff5f9;
+  text-shadow: 0 1px 3px rgba(38, 21, 62, 0.5);
+}
+
+.rainbow-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.rainbow-stats div {
+  display: grid;
+  gap: 0.1rem;
+  padding: 0.75rem 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.75);
+  border-radius: 0.75rem;
+  background: rgba(38, 21, 62, 0.32);
+}
+
+.rainbow-stats span {
+  color: #fff4bb;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+}
+
+.rainbow-stats strong {
+  color: #fff;
+  font-size: 1.05rem;
+}
+
+.stats-caption {
+  margin: 0.45rem 0 0;
+  color: #fff5f9;
+  text-shadow: 0 1px 3px rgba(38, 21, 62, 0.5);
+  font-size: 0.78rem;
+}
+
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 2rem;
+}
+
+.site-nav a {
+  padding: 0.35rem 0.8rem;
+  border: 1px solid rgba(255, 255, 255, 0.72);
+  border-radius: 999px;
+  color: #fff;
+  font-size: 0.9rem;
+  text-decoration: none;
+}
+
+.site-nav a:hover,
+.site-nav a:focus-visible {
+  color: var(--night);
+  background: #fff06a;
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}
+
+main {
+  display: grid;
+  gap: 1.5rem;
+  width: min(100% - 2rem, 980px);
+  margin: -2rem auto 3rem;
+}
+
+.card {
+  padding: clamp(1.25rem, 4vw, 2.25rem);
+  border: 1px solid rgba(128, 82, 199, 0.3);
+  border-radius: 1.25rem;
+  background: var(--paper);
+  backdrop-filter: blur(3px);
+  box-shadow: 0 14px 36px rgba(56, 35, 91, 0.16);
+}
+
+.card h2 {
+  margin-bottom: 0.8rem;
+  color: #38235d;
+  font-size: clamp(1.4rem, 4vw, 2rem);
+  line-height: 1.35;
+}
+
+.profile {
+  border-top: 5px solid var(--pink);
+}
+
+.gallery {
+  border-top: 5px solid var(--orange);
+}
+
+.image-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 1.25rem;
+}
+
+.image-card {
+  min-width: 0;
+  margin: 0;
+}
+
+.image-card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border-radius: 0.8rem;
+  border: 2px solid #b994eb;
+  background: #f3edff;
+  object-fit: cover;
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.image-card img:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(56, 35, 91, 0.24);
+}
+
+.image-card figcaption {
+  margin-top: 0.5rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tag-list li {
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  color: #38235d;
+  border: 1px solid currentColor;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.tag-list li:nth-child(6n + 1) {
+  background: #ffe0ed;
+}
+
+.tag-list li:nth-child(6n + 2) {
+  background: #ffebcf;
+}
+
+.tag-list li:nth-child(6n + 3) {
+  background: #fff7c7;
+}
+
+.tag-list li:nth-child(6n + 4) {
+  background: #d7f6e8;
+}
+
+.tag-list li:nth-child(6n + 5) {
+  background: #dcefff;
+}
+
+.tag-list li:nth-child(6n) {
+  background: #eee0ff;
+}
+
+.story {
+  overflow: hidden;
+  padding-bottom: 0;
+}
+
+.story-image {
+  margin: 1.5rem 0;
+}
+
+.story-image img {
+  display: block;
+  width: 100%;
+  max-height: 30rem;
+  border: 3px solid #f3a5cc;
+  border-radius: 0.9rem;
+  object-fit: cover;
+  object-position: center 35%;
+}
+
+.story-image figcaption {
+  margin-top: 0.5rem;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.story-copy {
+  max-width: 48rem;
+}
+
+.story-copy p {
+  margin-bottom: 1rem;
+}
+
+.episode {
+  padding: 1.25rem 0;
+  border-bottom: 1px solid #dfd1f2;
+}
+
+.episode h3 {
+  margin: 0 0 0.8rem;
+  color: #6337a4;
+  font-size: 1.2rem;
+}
+
+.episode p:last-child {
+  margin-bottom: 0;
+}
+
+.story-copy .fiction-note {
+  margin-top: 1.5rem;
+  padding: 0.8rem 1rem;
+  border-left: 4px solid var(--purple);
+  background: #f1e8ff;
+}
+
+.rainbow-episode {
+  padding: 1.4rem;
+  border: 1px solid #d6b7ef;
+  border-radius: 0.9rem;
+  background-image:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.86), rgba(255, 238, 248, 0.86)),
+    url("../assets/eita-rainbow.jpg");
+  background-size: cover, 88px 88px;
+  background-repeat: no-repeat, repeat;
+}
+
+.rainbow-episode h3 {
+  color: #6337a4;
+}
+
+.storyboard {
+  border-top: 5px solid var(--green);
+}
+
+.comic {
+  overflow: hidden;
+  border: 2px solid #75c4e7;
+  background:
+    radial-gradient(circle at 100% 0, rgba(83, 190, 235, 0.2), transparent 16rem),
+    rgba(255, 255, 255, 0.92);
+}
+
+.comic .eyebrow {
+  color: #277ca5;
+}
+
+.comic-intro {
+  padding: 0.8rem 1rem;
+  border-radius: 0.75rem;
+  background: #e8f7ff;
+}
+
+.comic .episode {
+  border-bottom-style: dashed;
+}
+
+.sound-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin-top: 1.5rem;
+}
+
+.sound-strip span {
+  padding: 0.4rem 0.9rem;
+  border: 2px solid #38235d;
+  border-radius: 0.45rem;
+  color: #38235d;
+  background: #ffb6d2;
+  font-weight: 800;
+  transform: rotate(-2deg);
+}
+
+.sound-strip span:nth-child(2) {
+  background: #fff09b;
+  transform: rotate(2deg);
+}
+
+.sound-strip span:nth-child(3) {
+  background: #a9e8cd;
+  transform: rotate(-1deg);
+}
+
+.shot-list {
+  padding-left: 1.6rem;
+}
+
+.shot-list li {
+  margin: 0.8rem 0;
+  padding-left: 0.25rem;
+}
+
+.shot-list li::marker {
+  color: #6337a4;
+  font-weight: 800;
+}
+
+.safety {
+  border-top: 5px solid var(--green);
+}
+
+.check-list,
+.goals ul {
+  padding-left: 1.4rem;
+}
+
+.check-list li,
+.goals li {
+  margin: 0.45rem 0;
+  padding-left: 0.2rem;
+}
+
+.check-list li::marker {
+  color: #27845c;
+}
+
+.small-note {
+  margin: 1rem 0 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+footer {
+  padding: 1.5rem;
+  color: #fff;
+  border-top: 5px solid #fff;
+  background-image:
+    linear-gradient(110deg, rgba(181, 21, 86, 0.92), rgba(178, 76, 11, 0.92), rgba(146, 116, 7, 0.94), rgba(3, 110, 65, 0.93), rgba(15, 79, 141, 0.93), rgba(82, 38, 147, 0.94)),
+    url("../assets/eita-rainbow.jpg");
+  background-size: 100% 100%, 100px 100px;
+  background-repeat: no-repeat, repeat;
+  text-align: center;
+}
+
+footer p {
+  margin: 0;
+}
+
+@media (max-width: 600px) {
+  .site-header {
+    padding: 3.5rem 1rem 4rem;
+  }
+
+  .rainbow-stats {
+    gap: 0.45rem;
+  }
+
+  .rainbow-stats div {
+    padding: 0.65rem;
+  }
+
+  .flight-track {
+    height: 5.5rem;
+  }
+
+  main {
+    width: min(100% - 1rem, 980px);
+    gap: 1rem;
+  }
+
+  .card {
+    border-radius: 0.9rem;
+  }
+
+  .story-image img {
+    max-height: 22rem;
+  }
+
+  .image-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .site-nav {
+    gap: 0.45rem;
+  }
+
+  .site-nav a {
+    font-size: 0.82rem;
+  }
+}
+
+@media (max-width: 420px) {
+  .image-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .rainbow-stats {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .hero-drone {
+    left: calc(100% - 5.25rem);
+    animation: none;
+  }
+
+  .drone-rotor {
+    animation: none;
+  }
+
+  .image-card img {
+    transition: none;
+  }
+}
