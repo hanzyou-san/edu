@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="ドローン専攻の小田瑛太によるポートフォリオ。虹色の写真と、拓哉を主人公にした空撮の創作ストーリーを紹介します。">
+    <meta name="description" content="ドローン専攻の小田瑛太によるポートフォリオ。共有写真の色や衣装を場面に生かした拓哉の創作ストーリー、絵コンテ、ミニゲームを紹介します。">
     <title>小田瑛太 | ドローンポートフォリオ</title>
     <link rel="stylesheet" href="style.css">
   </head>
@@ -11,9 +11,14 @@
     <header class="site-header">
       <!-- DAY 14: 自分を表す見出しと短い紹介を書こう -->
       <div class="hero">
+        <img class="rainbow-sticker hero-sticker" src="../assets/eita-rainbow.jpg" alt="" aria-hidden="true">
         <p class="eyebrow">小田瑛太 · DRONE × RAINBOW</p>
         <h1>小田瑛太、空へ。</h1>
-        <p class="hero-lead">ドローン専攻の小田瑛太が、空撮や映像づくりに挑戦するポートフォリオ。虹色の写真から広がる、拓哉の空の冒険も紹介します。</p>
+        <p class="hero-lead">ドローン専攻の小田瑛太が、空撮や映像づくりに挑戦するポートフォリオ。共有写真の色や衣装から組み立てた、拓哉の七色フライトストーリーをお届けします。</p>
+        <figure class="hero-portrait">
+          <img src="../assets/takuya-tuxedo.jpg" alt="室内で黒いタキシードとシルクハットを身につけ、ポーズをとる人物">
+          <figcaption>STILL 01 · 星の上映会への招待</figcaption>
+        </figure>
         <a class="button" href="#flight-log">飛行日誌を読む</a>
         <p class="fiction-note">制作者は小田瑛太です。拓哉の物語は、共有画像から着想したフィクションです。</p>
         <div class="flight-track" aria-hidden="true">
@@ -47,7 +52,7 @@
         </div>
         <nav class="site-nav" aria-label="ページ内ナビゲーション">
           <a href="#profile">プロフィール</a>
-          <a href="#gallery">ギャラリー</a>
+          <a href="#game">ミニゲーム</a>
           <a href="#flight-log">飛行日誌</a>
           <a href="#rainbow-chapter">虹色編</a>
           <a href="#special">特別編</a>
@@ -66,6 +71,10 @@
       <section class="card profile" id="profile">
         <p class="eyebrow">PROFILE</p>
         <h2>制作者プロフィール：小田瑛太</h2>
+        <figure class="profile-photo">
+          <img src="../assets/takuya-profile.jpg" alt="黒いサングラスをかけ、室内に立つ人物の写真">
+          <figcaption>PHOTO NOTE · 物語の登場人物を紹介するポートレート。</figcaption>
+        </figure>
         <p>小田瑛太です。ドローン専攻で、空撮や映像づくりに挑戦しています。</p>
         <p>空から見える景色や、カメラの動きで伝わる表現に興味があります。</p>
         <p>撮影のアイデアを考え、計画を立てて、作品としてまとめる力を身につけたいです。</p>
@@ -80,117 +89,191 @@
         </ul>
       </section>
 
-      <section class="card gallery" id="gallery">
-        <p class="eyebrow">PHOTO GALLERY</p>
-        <h2>写真からふくらむ拓哉のイメージ</h2>
-        <p>次の写真をヒントに、ドローンに夢中な架空の拓哉を描きました。</p>
-        <div class="image-grid">
-          <figure class="image-card">
-            <img src="../assets/takuya-blue.jpg" alt="青い背景の前でサングラスをかけた人物">
-            <figcaption>青い背景を見て、空撮のアイデアを考えているところ。</figcaption>
-          </figure>
-          <figure class="image-card">
-            <img src="../assets/takuya-profile.jpg" alt="サングラスをかけた人物がカメラの方を向いている写真">
-            <figcaption>次のミッションを発表する、拓哉のイメージ。</figcaption>
-          </figure>
-          <figure class="image-card">
-            <img src="../assets/takuya-tuxedo.jpg" alt="シルクハットとタキシード姿でポーズをとる人物">
-            <figcaption>空撮発表会に登場する、架空の司会者スタイル。</figcaption>
-          </figure>
-          <figure class="image-card">
-            <img src="../assets/takuya-art.jpg" alt="金色のキャラクターが空を背景にポーズをとるイラスト">
-            <figcaption>空の冒険をイメージした、にぎやかなイラスト。</figcaption>
-          </figure>
-          <figure class="image-card">
-            <img src="../assets/takuya-blue-face.jpg" alt="青い背景の前でサングラスをかけ、手を上げている人物">
-            <figcaption>新しいミッションを思いついた瞬間、という設定。</figcaption>
-          </figure>
-          <figure class="image-card">
-            <img src="../assets/takuya-goggles.jpg" alt="ゴーグルを着けた人物の顔の画像">
-            <figcaption>空撮映像をチェックするゴーグル姿のイメージ。</figcaption>
-          </figure>
-          <figure class="image-card">
-            <img src="../assets/takuya-expression.jpg" alt="青い背景に浮かぶ人物の顔の画像">
-            <figcaption>雲の向こうを見つけた、という架空のワンシーン。</figcaption>
-          </figure>
+      <section class="card game" id="game">
+        <p class="eyebrow">RAINBOW DRONE GAME</p>
+        <h2>虹色スマイルをキャッチ！</h2>
+        <p>「ゲームスタート」を押したら、15秒間で動き回るスマイルを何個集められるか挑戦しよう。</p>
+        <p class="small-note">スマイルをタップまたはクリックすると得点。キーボードでは、ボタンにフォーカスして Enter キーか Space キーを押します。</p>
+        <div class="game-scoreboard" aria-label="ゲームの記録">
+          <p>のこり <strong id="game-time">15</strong> 秒</p>
+          <p>スコア <strong id="game-score">0</strong></p>
         </div>
-        <p class="small-note">写真の人物についての経歴や性格を説明するものではありません。文章は写真から着想したフィクションです。</p>
+        <div class="game-arena" id="game-arena" aria-label="ゲームエリア">
+          <span class="game-cloud cloud-one" aria-hidden="true">☁️</span>
+          <span class="game-cloud cloud-two" aria-hidden="true">☁️</span>
+          <button class="game-target" id="game-target" type="button" aria-label="虹色スマイルをキャッチ" disabled>
+            <img src="../assets/eita-rainbow.jpg" alt="">
+          </button>
+        </div>
+        <div class="game-controls">
+          <button class="button game-start" id="game-start" type="button">ゲームスタート</button>
+          <p class="game-status" id="game-status" role="status" aria-live="polite">準備ができたらスタート！</p>
+        </div>
+        <noscript><p class="small-note">このゲームを遊ぶには、ブラウザーで JavaScript を有効にしてください。</p></noscript>
       </section>
 
       <section class="card story" id="flight-log">
-        <p class="eyebrow">FLIGHT LOG 01 · RAINBOW EDITION</p>
-        <h2>AI小説風ストーリー「サンタ拓哉と空の大作戦」</h2>
-        <figure class="story-image">
-          <img src="../assets/takuya-christmas.jpg" alt="クリスマスツリーの横で、サンタ帽とサングラスを身につけた人物">
-          <figcaption>共有画像をもとにした、架空のキャラクターイメージ。</figcaption>
+        <p class="eyebrow">FLIGHT LOG 01 · PHOTO STORY</p>
+        <h2>写真から組み立てる創作ストーリー「七色のフライトプラン」</h2>
+        <div class="story-intro">
+          <p>主人公の拓哉は、共有写真から着想したフィクションの登場人物です。</p>
+          <p>写真は人物の性格や経歴を説明する資料ではありません。衣装、色、背景、表情を映画のワンシーンのように読み替え、飛行前の準備から作品完成までを組み立てました。</p>
+        </div>
+        <figure class="smile-photo">
+          <img class="rainbow-sticker" src="../assets/eita-rainbow.jpg" alt="虹色のスマイルの写真">
+          <figcaption>STORY MARKER · 物語の場面をつなぐ虹色の目印。</figcaption>
         </figure>
         <div class="story-copy">
           <article class="episode">
-            <h3>第一話：月まで届けるプレゼント？</h3>
-            <p>「今年のクリスマスは、ドローンで町の景色を撮影する。最高の映像をみんなに見せるぜ！」</p>
-            <p>サンタ帽をかぶった拓哉は、コントローラーを手にして大きくうなずいた。</p>
-            <p>プレゼントの袋を開けると、中から出てきたのは地図とチェックリストだった。</p>
-            <p>地図には、なぜか月までの道のりが赤い線で描かれている。</p>
-            <p>「月まで撮りに行くのか。さすが俺のミッション、スケールが違うな！」</p>
-            <p>そのとき、ドローンのプロペラはまだ箱の中だということに気がついた。</p>
+            <h3>第一話：黒い正装の招待状</h3>
+            <p>黒いタキシードとシルクハットが写る一枚を、物語のオープニングに選びました。</p>
+            <p>ここでは拓哉を、雲の上の映像祭へ招かれた架空の案内役として描きます。写真から職業や出来事を推測するのではなく、衣装の印象を舞台の設定に生かした演出です。</p>
+            <p>封筒に入っていた指令は、「空の色を一枚の映像に閉じ込めること」。拓哉は地図を広げ、撮影場所、天気、飛行ルールを書き込んだチェックリストを作ります。</p>
+            <p>「準備ができるまでは飛ばさない。まずは、どんな景色を伝えたいか決めよう。」</p>
           </article>
           <article class="episode">
-            <h3>第二話：青い空の作戦会議</h3>
-            <p>拓哉は青い背景の前に立ち、撮影の作戦を考え始めた。</p>
-            <p>撮りたいのは、クリスマスツリーの上から町を見渡すような映像だ。</p>
-            <p>しかし、窓の外では風見鶏がくるくる回り、旗も大きくはためいている。</p>
-            <p>拓哉はチェックリストを見直し、天気と風、飛行する場所のルールを確認した。</p>
-            <p>「今日は飛ばさない。安全に撮れる日まで、作戦を練るぜ。」</p>
-            <p>代わりに机の上で小さな模型を動かし、カメラの向きや映像の順番を試すことにした。</p>
-            <p>模型がツリーの周りを一周すると、最後に星の飾りへちょこんと着陸した。</p>
-            <p>「今のは予定どおり……ということにしておこう。」</p>
+            <div class="episode-stills episode-stills-left">
+              <figure class="episode-still">
+                <img src="../assets/takuya-goggles.jpg" alt="大きなゴーグルをかけた人物の顔のアップ">
+                <figcaption>STILL 02 · シミュレーターをのぞく</figcaption>
+              </figure>
+            </div>
+            <h3>第二話：ゴーグルの向こうにある空</h3>
+            <p>光を反射するゴーグルの写真から、拓哉が飛行シミュレーターでルートを確認する場面を考えました。</p>
+            <p>画面の中には、広い空と小さな撮影ポイント。拓哉はカメラの向きを変えながら、どの高さなら景色の奥行きが伝わるかを試します。</p>
+            <p>実機を飛ばす前に、飛行場所のルール、風、機体の状態を調べることも忘れません。</p>
+            <p>「今日は練習日。うまく撮るための準備も、ミッションの一部だ。」</p>
           </article>
           <article class="episode">
-            <h3>第三話：飛ばさない勇気もミッション</h3>
-            <p>次の日、拓哉は撮影場所のルールと必要な許可を確認した。</p>
-            <p>周りに人がいないか、機体の状態はどうか、撮影した映像に他の人のプライバシーが写り込まないかも考えた。</p>
-            <p>準備を進めるうちに、予定していた場所では撮影しないほうがよいと分かった。</p>
-            <p>「場所を変えよう。撮ることより、安全に楽しめることが先だ。」</p>
-            <p>拓哉は先生に相談し、ルールを確認できる別の撮影方法を考え直した。</p>
-            <p>その判断のおかげで、撮影計画はもっと分かりやすく、みんなに説明できるものになった。</p>
+            <div class="episode-stills episode-stills-pair">
+              <figure class="episode-still">
+                <img src="../assets/takuya-blue.jpg" alt="青い背景の前でポーズをとる人物">
+                <figcaption>STILL 03A · 青いスタジオ</figcaption>
+              </figure>
+              <figure class="episode-still">
+                <img src="../assets/takuya-blue-face.jpg" alt="青い背景に切り抜かれた人物の顔のアップ">
+                <figcaption>STILL 03B · 表情の寄りカット</figcaption>
+              </figure>
+            </div>
+            <h3>第三話：青いスタジオの合成テスト</h3>
+            <p>青い背景の写真は、編集で空や雲を重ねるスタジオの場面として使います。</p>
+            <p>顔のアップは、映像の途中に差し込むリアクション用のカット。二枚の写真を並べることで、「背景を変える前」と「表情を見せる瞬間」の違いが伝わるようにしました。</p>
+            <p>拓哉は、画面の青を夜空や雲に置き換えたらどう見えるか、編集ソフトで試します。</p>
+            <p>一度で決めず、色の境目や画面の明るさを少しずつ調整。写真の見た目から思いついた演出を、短い映像の設計図へ変えていきます。</p>
           </article>
           <article class="episode">
-            <h3>第四話：空に残った一枚</h3>
-            <p>撮影できる条件がそろった日、拓哉は決められた範囲の中で、ゆっくり景色を撮影した。</p>
-            <p>映像には、夕方の光に照らされたツリーと、窓に映る小さな星が写っていた。</p>
-            <p>月までは届かなかったけれど、見返すたびに撮影の日を思い出せる映像になった。</p>
-            <p>「大成功だ。次の目標は、映像にぴったりの音楽をつけることだな！」</p>
-            <p>拓哉が編集ボタンを押すと、画面には「まずは保存先を確認してください」と表示された。</p>
-            <p>彼はうなずき、今度は保存先を確認してから、作品に名前をつけた。</p>
+            <div class="episode-stills episode-stills-left">
+              <figure class="episode-still">
+                <img src="../assets/takuya-expression.jpg" alt="青い背景の中央に、驚いたような表情の人物が写る">
+                <figcaption>STILL 04 · 予想外の通知が届く</figcaption>
+              </figure>
+            </div>
+            <h3>第四話：予想外の通知と作戦変更</h3>
+            <p>驚いた表情の写真を見て、編集画面に「風が強くなりました」という通知が出る場面を思いつきました。</p>
+            <p>この表情はストーリー用の演出で、実際に起きた出来事を表しているわけではありません。</p>
+            <p>拓哉は飛行をいったん見送り、先生に相談して撮影場所と方法を見直します。安全に撮れる条件がそろわないなら、シミュレーターや地上の模型で映像案を仕上げることにしました。</p>
+            <p>「予定を変えるのも、いい映像をつくるための判断だ。」</p>
           </article>
           <article class="episode rainbow-episode" id="rainbow-chapter">
-            <h3>第五話：雲の上の虹色ラウンジ</h3>
-            <p>映像が完成した夜、拓哉のもとに七色に輝く招待状が届いた。</p>
-            <p>送り主は、雲の上にあるという架空の「スカイパレス」。住所欄には「星を目印に」とだけ書かれている。</p>
-            <p>ラウンジの入り口では、虹色の制服を着た案内ロボットが、星形のカードを差し出した。</p>
-            <p>カードには「本日の特別ミッション：夜景をいちばん美しく見せる映像を考える」とある。</p>
-            <p>大きな窓の向こうには、赤や青、緑の光がきらめく街が広がっていた。シャンデリアも、テーブルも、なぜか全部ドローンの形をしている。</p>
-            <p>「この景色を撮ったら、きっと最高だ！」</p>
-            <p>拓哉はすぐに飛ばすのではなく、ラウンジのルールと撮影許可を確認した。室内では実機を飛ばさず、まずシミュレーターでカメラの動きを試すことにした。</p>
-            <p>画面の中のカメラが街をゆっくり横切ると、夜景は宝石箱のようにきらめいた。</p>
-            <p>完成した映像を披露すると、案内ロボットは拍手の代わりに、胸のライトを七色に点滅させた。</p>
-            <p>「記念品は、虹色のメモリーカードです！」</p>
-            <p>箱を開けると、中に入っていたのは虹色のキャンディー。拓哉は「データ保存は別のカードにしよう」と笑った。</p>
+            <div class="episode-stills">
+              <figure class="episode-still">
+                <img src="../assets/takuya-christmas.jpg" alt="クリスマスツリーの横で、サンタ帽とサングラスを身につけた人物">
+                <figcaption>STILL 05 · 冬の上映会のポスター</figcaption>
+              </figure>
+            </div>
+            <h3>第五話：クリスマスの一枚に残す景色</h3>
+            <p>ツリーとサンタ帽が写る写真から、冬の上映会を物語の舞台にしました。</p>
+            <p>拓哉が完成させたいのは、飾りの光がゆっくり広がっていくような短い映像です。</p>
+            <p>人が集まる場所ではドローンを飛ばさず、撮影できる範囲や許可を確認します。条件が整わないときは、写真やシミュレーターを使って編集で景色をつなぎます。</p>
+            <p>最後に画面へ映るのは、ツリーの星と、空に重ねた七色の光。冬の夜を思い出せる、静かなエンディングになりました。</p>
           </article>
-          <p class="fiction-note">この物語は共有画像から着想したフィクションです。実在する人物の事実や実際の飛行記録ではありません。</p>
+          <article class="episode">
+            <h3>第六話：エンドロールの次に</h3>
+            <p>上映会が終わると、拓哉は観客から届いた感想を読みながら、次の企画ノートを開きました。</p>
+            <p>ノートに描いたのは、雲の上にある架空の「スカイパレス」。金色の光や青空を使ったイメージ画は、特別編のポスターとしてページの別の場所に飾ります。</p>
+            <p>完成した映像を上映すると、案内ロボットの胸のライトが七色に点滅しました。</p>
+            <p>招待状の最後には「次のミッションは、見た人が自分でも空を見上げたくなる作品をつくること」と書かれていました。</p>
+          </article>
+          <p class="fiction-note">この物語は共有された写真やイラストから着想したフィクションです。登場人物の事実・経歴や実際の飛行記録を示すものではありません。</p>
         </div>
       </section>
 
       <section class="card storyboard" id="storyboard">
         <p class="eyebrow">VIDEO IDEA</p>
         <h2>動画にするなら「拓哉の空撮ミッション」</h2>
-        <p>これは動画の完成品ではなく、短い動画を作るための絵コンテ案です。</p>
+        <p>これは動画の完成品ではなく、写真をどの順番で見せるか考えた六つのカット案です。</p>
+        <div class="rainbow-sprinkles" aria-hidden="true">
+          <img class="rainbow-sticker" src="../assets/eita-rainbow.jpg" alt="">
+          <img class="rainbow-sticker" src="../assets/eita-rainbow.jpg" alt="">
+          <img class="rainbow-sticker" src="../assets/eita-rainbow.jpg" alt="">
+        </div>
         <ol class="shot-list">
-          <li><strong>オープニング：</strong>拓哉が地図を広げ、「今日の目標はクリスマスツリーの映像だ」と宣言する。</li>
-          <li><strong>作戦会議：</strong>天気、場所のルール、撮影範囲を確認し、無理のない計画を立てる。</li>
-          <li><strong>予想外の展開：</strong>風が強くなり、拓哉は飛行を延期して模型でカメラの動きを練習する。</li>
-          <li><strong>クライマックス：</strong>安全に撮影できる条件が整った日に、決めた範囲で景色を記録する。</li>
-          <li><strong>エンディング：</strong>撮影した映像を編集し、次の目標を発表する。</li>
+          <li>
+            <figure class="shot-frame">
+              <img src="../assets/takuya-tuxedo.jpg" alt="">
+              <figcaption>SHOT 01 · 招待状</figcaption>
+            </figure>
+            <div class="shot-copy">
+              <h3>物語の入口</h3>
+              <p>正装の写真をタイトルカットに使い、上映会からミッションが始まる構成にします。</p>
+              <p><strong>画面：</strong>人物を中央に置き、タイトルを上に重ねる。</p>
+            </div>
+          </li>
+          <li>
+            <figure class="shot-frame">
+              <img src="../assets/takuya-goggles.jpg" alt="">
+              <figcaption>SHOT 02 · 準備</figcaption>
+            </figure>
+            <div class="shot-copy">
+              <h3>飛行前の確認</h3>
+              <p>ゴーグルのアップからシミュレーター画面へ切り替え、撮影前の計画を見せます。</p>
+              <p><strong>画面：</strong>手元と画面を交互に映す。</p>
+            </div>
+          </li>
+          <li>
+            <figure class="shot-frame">
+              <img src="../assets/takuya-blue.jpg" alt="">
+              <figcaption>SHOT 03 · 合成テスト</figcaption>
+            </figure>
+            <div class="shot-copy">
+              <h3>青い背景を空へ</h3>
+              <p>青い背景を別の景色に置き換える編集を見せ、写真が映像へ変わる過程を伝えます。</p>
+              <p><strong>画面：</strong>背景が切り替わる前後を並べる。</p>
+            </div>
+          </li>
+          <li>
+            <figure class="shot-frame">
+              <img src="../assets/takuya-expression.jpg" alt="">
+              <figcaption>SHOT 04 · 予定変更</figcaption>
+            </figure>
+            <div class="shot-copy">
+              <h3>風の知らせ</h3>
+              <p>驚いた表情のカットに「風が強くなりました」の文字を重ね、計画を変える場面へつなぎます。</p>
+              <p><strong>画面：</strong>通知を短く表示して、シミュレーターへ戻る。</p>
+            </div>
+          </li>
+          <li>
+            <figure class="shot-frame">
+              <img src="../assets/takuya-christmas.jpg" alt="">
+              <figcaption>SHOT 05 · 冬の上映会</figcaption>
+            </figure>
+            <div class="shot-copy">
+              <h3>光をつなぐ</h3>
+              <p>ツリーの写真を作品のラストに使い、七色の光を重ねて冬の映像を完成させます。</p>
+              <p><strong>画面：</strong>明るさを少し落とし、光をゆっくり見せる。</p>
+            </div>
+          </li>
+          <li>
+            <figure class="shot-frame">
+              <img src="../assets/takuya-art.jpg" alt="">
+              <figcaption>SHOT 06 · 次の空想</figcaption>
+            </figure>
+            <div class="shot-copy">
+              <h3>エンドカード</h3>
+              <p>イラストを写真と混同しないよう「イメージ画」と表示し、次の作品への予告にします。</p>
+              <p><strong>画面：</strong>「次のミッションへ」の文字で締める。</p>
+            </div>
+          </li>
         </ol>
         <p class="small-note">実際の撮影では、飛行場所・許可・周囲の人への配慮を先に確認します。条件が整わないときは飛行しません。</p>
       </section>
@@ -198,7 +281,12 @@
       <section class="card comic" id="special">
         <p class="eyebrow">SPECIAL FLIGHT REPORT</p>
         <h2>拓哉とドローンのドタバタ特別編</h2>
+        <img class="rainbow-sticker comic-sticker" src="../assets/eita-rainbow.jpg" alt="" aria-hidden="true">
         <p class="comic-intro">ここからは、現実では起きないマンガ風の架空エピソードです。</p>
+        <figure class="special-poster">
+          <img src="../assets/takuya-art.jpg" alt="青い空と金色の小道具に囲まれ、ポーズをとる人物を描いたイラスト">
+          <figcaption>特別編ポスター案 · 写真ではなく、空想の飛行ステージを描いたイラスト。</figcaption>
+        </figure>
         <article class="episode">
           <h3>事件その1：千切りになったのは飛行計画書</h3>
           <p>「今日は映画みたいなアクション映像を撮るぞ！」と拓哉は大きな声で宣言した。</p>
@@ -237,6 +325,7 @@
           <li>飛行中は機体を見失わないようにする</li>
         </ul>
         <p class="small-note">実際に飛行するときは、最新の法律・施設のルール・学校の指示を確認してください。</p>
+        <p class="small-note">写真やイラストを公開する前に、本人・撮影者・権利者から掲載の許可を得ているか確認してください。</p>
       </section>
 
       <section class="card goals">
@@ -252,7 +341,69 @@
     </main>
 
     <footer>
+      <img class="rainbow-sticker footer-sticker" src="../assets/eita-rainbow.jpg" alt="" aria-hidden="true">
       <p>制作者：小田瑛太 | DRONE × RAINBOW × CREATIVE</p>
+      <p class="footer-note">拓哉の物語は共有素材から着想したフィクションです。</p>
     </footer>
+    <script>
+      const gameArena = document.querySelector("#game-arena");
+      const gameTarget = document.querySelector("#game-target");
+      const gameStart = document.querySelector("#game-start");
+      const gameTime = document.querySelector("#game-time");
+      const gameScore = document.querySelector("#game-score");
+      const gameStatus = document.querySelector("#game-status");
+      const gameDuration = 15;
+      let secondsLeft = gameDuration;
+      let score = 0;
+      let gameTimer = null;
+
+      function moveTarget() {
+        const maxLeft = Math.max(0, gameArena.clientWidth - gameTarget.offsetWidth);
+        const maxTop = Math.max(0, gameArena.clientHeight - gameTarget.offsetHeight);
+        gameTarget.style.left = `${Math.floor(Math.random() * (maxLeft + 1))}px`;
+        gameTarget.style.top = `${Math.floor(Math.random() * (maxTop + 1))}px`;
+      }
+
+      function finishGame() {
+        window.clearInterval(gameTimer);
+        gameTimer = null;
+        gameTarget.disabled = true;
+        gameStart.disabled = false;
+        gameStart.textContent = "もう一度プレイ";
+        gameStatus.textContent = `終了！ ${score} 個キャッチしました。もう一度挑戦する？`;
+      }
+
+      gameStart.addEventListener("click", () => {
+        window.clearInterval(gameTimer);
+        secondsLeft = gameDuration;
+        score = 0;
+        gameTime.textContent = String(secondsLeft);
+        gameScore.textContent = String(score);
+        gameTarget.disabled = false;
+        gameStart.disabled = true;
+        gameStatus.textContent = "スタート！スマイルを追いかけよう。";
+        moveTarget();
+        gameTarget.focus();
+        gameTimer = window.setInterval(() => {
+          secondsLeft -= 1;
+          gameTime.textContent = String(secondsLeft);
+
+          if (secondsLeft <= 0) {
+            finishGame();
+          }
+        }, 1000);
+      });
+
+      gameTarget.addEventListener("click", () => {
+        if (gameTimer === null) {
+          return;
+        }
+
+        score += 1;
+        gameScore.textContent = String(score);
+        gameStatus.textContent = `${score} 個キャッチ！次のスマイルを探そう。`;
+        moveTarget();
+      });
+    </script>
   </body>
 </html>
